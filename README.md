@@ -1,6 +1,6 @@
 # Heart Disease Bias Audit
 
-Code for my English paper looking at bias in medical datasets, using the Kaggle Heart Failure Prediction dataset (`heart.csv`).
+A quick audit of a Random Forest model on the heart failure dataset.
 
 ## What's in here
 - `heart_analysis.ipynb`: loads the data, checks for weird values, trains a Random Forest model, and splits the accuracy by sex.
